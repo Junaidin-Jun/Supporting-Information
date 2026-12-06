@@ -1,4 +1,4 @@
-npts 45 45 40                        # num.grid points in xyz
+npts 44 44 40                        # num.grid points in xyz
 gridfld reseptoregfr.maps.fld        # grid_data_file
 spacing 0.375                        # spacing(A)
 receptor_types A C HD N OA SA        # receptor atom types
