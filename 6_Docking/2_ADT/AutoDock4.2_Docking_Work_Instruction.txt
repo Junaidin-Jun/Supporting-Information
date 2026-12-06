@@ -171,7 +171,7 @@ Reference ligand:
     Co-crystallized erlotinib
 
 Grid:
-    45 × 45 × 40 points
+    44 × 44 × 40 points
 
 Spacing:
     0.375 Å
