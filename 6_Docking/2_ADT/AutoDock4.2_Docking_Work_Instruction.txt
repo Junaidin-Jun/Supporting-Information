@@ -59,8 +59,8 @@ Grid center:
     Z = 52.002 Å
 
 Number of grid points:
-    X = 45
-    Y = 45
+    X = 44
+    Y = 44
     Z = 40
 
 Grid spacing:
